@@ -6,7 +6,8 @@ You can take any car or bike on the street, fight or pick up a gun, run story mi
 
 ## Play
 
-- **Locally:** open `index.html` in a recent desktop browser. Chrome, Edge or Firefox are best.
+- **Online:** [sachinbalakrishna.cv/neon-harbour](https://sachinbalakrishna.cv/neon-harbour/)
+- **Locally:** open `index.html` in a recent browser. Chrome, Edge or Firefox are best on a computer, and it also runs in phone browsers.
 - **Vercel:** import this repo as a new project. Use the "Other" framework preset with no build command and no output directory. It deploys as a static site.
 - **GitHub Pages:** go to Settings → Pages, choose "Deploy from a branch" and pick `main` / root.
 
@@ -31,7 +32,16 @@ You can take any car or bike on the street, fight or pick up a gun, run story mi
 | M | Sound on / off |
 | Esc | Menu · sensitivity |
 
-Gamepads work too. On a phone, a left stick drives or walks, and buttons on the right cover gas, brake, running, fighting, switching weapons and getting in.
+Gamepads work too.
+
+### On a phone
+
+The game plays held upright or sideways.
+
+- **Moving:** put your thumb anywhere on the left side and a stick appears under it. Push it to the edge to run. In a car it becomes a left–right steering slider.
+- **On foot:** the right side has Punch (it becomes Shoot when you hold a gun), Jump and Switch weapon. A **Get in** button appears when a car or bike is close.
+- **Driving:** the right side has Gas, Brake, Drift and Get out. Horn and Radio sit next to Menu and Camera at the top left.
+- **Looking around:** drag anywhere else on the screen.
 
 ## What's in it
 
@@ -43,6 +53,7 @@ Gamepads work too. On a phone, a left stick drives or walks, and buttons on the 
   - Doors that open, tyres that can pop, and breakable lights and glass.
 - **Traffic and people:**
   - AI traffic that stops at red lights.
+  - Street racers in neon-lit cars that drift through town, usually with police chasing them. Steal one and the chase is on you.
   - Pedestrians cross at crossings, chat in pairs, take phone calls, text while walking and dive out of the way of fast cars.
   - Ragdoll falls and get-ups, with no gore.
 - **Police:**
