@@ -1,4 +1,4 @@
-# Neon Harbor
+## Neon Harbor
 
 An open-world driving and action game that runs in the browser. It is set on a harbor island at sunset. There is nothing to install: it is a single `index.html` built on three.js r147, which loads from a CDN.
 
