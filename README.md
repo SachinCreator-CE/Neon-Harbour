@@ -43,7 +43,7 @@ The game plays held upright or sideways.
 - **Driving:** the right side has Gas, Brake, Drift and Get out. Horn and Radio sit next to Menu and Camera at the top left.
 - **Looking around:** drag anywhere else on the screen.
 
-# What's in it
+## What's in it
 
 - **City:** an island city with traffic lights, lanes and intersections, a promenade, a pier, a lighthouse and street props you can knock over.
 - **Time and weather:** a full day/night cycle plus rain and overcast weather.
