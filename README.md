@@ -11,7 +11,7 @@ You can take any car or bike on the street, fight or pick up a gun, run story mi
 - **Vercel:** import this repo as a new project. Use the "Other" framework preset with no build command and no output directory. It deploys as a static site.
 - **GitHub Pages:** go to Settings → Pages, choose "Deploy from a branch" and pick `main` / root.
 
-## Controls
+## Controls.  
 
 | Key | Action |
 | --- | --- |
